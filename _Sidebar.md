@@ -1,5 +1,6 @@
 ### Intro
 - [Introduction](Home)
+- [Getting Started](GettingStarted)
 
 ### Sections
 - [About](About)
