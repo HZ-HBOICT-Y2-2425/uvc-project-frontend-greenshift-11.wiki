@@ -6,7 +6,7 @@
 - [Team](Team)
 - [Urban Heroes](Urban-Heroes)
 - [User Manual](User-Manual)
-- [Branching Model(Branching-Model)]
+- [Branching Model](Branching-Model)
 ### Advanced Topics
 - [API Reference](API-Reference)
 - [Project](Project)
