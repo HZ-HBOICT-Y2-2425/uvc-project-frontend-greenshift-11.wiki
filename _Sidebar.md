@@ -1,5 +1,5 @@
-### Home
-- [Main Page](Home)
+
+- [Introduction](Home)
 
 ### Sections
 - [About](About)
