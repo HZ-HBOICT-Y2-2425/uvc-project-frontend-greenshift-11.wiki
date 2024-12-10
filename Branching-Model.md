@@ -37,6 +37,17 @@ Our project follows a branching model designed to ensure stability and clarity i
 - If there's a critical issue in `main`, create a `hotfix` branch from `main`.
 - After fixing the issue, merge the hotfix into both `main` and `dev`.
 
+### 3. **Releasing a New Version**:
+#### Example: **Release v1.0.0**
+- After several features and bug fixes, you're ready to release a new version of the product.
+- **Step 1**: Make sure `dev` is up-to-date with `main`. If there have been any changes to `main`, merge them into `dev`.
+- **Step 2**: Create a `release` branch from `dev`, e.g., `release/v1.0.0`.
+- **Step 3**: In the `release/v1.0.0` branch, make any final adjustments (version numbers, build configurations, etc.) and run tests to ensure everything is working.
+- **Step 4**: Once the release branch is ready, merge it into both `main` and `dev`:
+  - Merge `release/v1.0.0` into `main` to finalize the release.
+  - Merge `release/v1.0.0` back into `dev` to make sure the changes are reflected in the development branch.
+- **Step 5**: Tag the release on the `main` branch with the version number (e.g., `v1.0.0`).
+
 ---
 
 ![WhatsApp Image 2024-12-10 at 14 47 45_c6bc618b](https://github.com/user-attachments/assets/7ddb9844-5188-49a3-8f75-19288eda0b0a)
