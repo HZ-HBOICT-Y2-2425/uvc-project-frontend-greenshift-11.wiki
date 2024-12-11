@@ -4,6 +4,7 @@
 - [Documentation](Documentation)
 - [Config](Config)
 - [FAQ](FAQ)
+- [ToS](ToS)
 
 ### Sections
 - [About](About)
