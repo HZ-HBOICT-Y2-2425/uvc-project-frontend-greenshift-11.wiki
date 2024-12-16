@@ -11,6 +11,7 @@
 - [Urban Heroes](Urban-Heroes)
 - [User Manual](User-Manual)
 - [Branching Model](Branching-Model)
+- [Backlog documentation](Backlog-documentation
 
 ### Advanced Topics
 - [API Reference](API-Reference)
