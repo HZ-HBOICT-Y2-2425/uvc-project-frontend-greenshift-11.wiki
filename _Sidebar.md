@@ -1,6 +1,5 @@
 ### Intro
 - [Introduction](Home)
-- [Getting Started](GettingStarted)
 - [Documentation](Documentation)
 - [Config](Config)
 - [FAQ](FAQ)
