@@ -1,7 +1,6 @@
 ### Intro
 - [Introduction](Home)
 - [Documentation](Documentation)
-- [Config](Config)
 - [FAQ](FAQ)
 - [ToS](ToS)
 
@@ -11,7 +10,3 @@
 - [User Manual](User-Manual)
 - [Branching Model](Branching-Model)
 - [Backlog documentation](Backlog-documentation)
-
-### Advanced Topics
-- [API Reference](API-Reference)
-- [Project](Project)
