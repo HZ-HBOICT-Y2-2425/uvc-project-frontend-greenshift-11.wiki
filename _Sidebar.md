@@ -12,4 +12,4 @@
 - [Backlog documentation](Backlog-documentation)
 
 ### New Developer
-- [Hotfix Documentation](Hotfix Documentation)
+- [Hotfix Documentation](Hotfix-Documentationn)
