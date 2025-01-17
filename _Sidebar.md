@@ -10,3 +10,6 @@
 - [User Manual](User-Manual)
 - [Branching Model](Branching-Model)
 - [Backlog documentation](Backlog-documentation)
+
+### New Developer
+- [Hotfix Documentation](Hotfix Documentation)
