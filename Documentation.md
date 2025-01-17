@@ -244,4 +244,70 @@ At the moment there is no use for an API yet, so it is yet to be implemented.
 ### Release
 
 Our project release can be viewed at:  
-[GreenShift Release](https://stunning-concha-0525ab.netlify.app/)
+* [GreenShift Release 1](https://stunning-concha-0525ab.netlify.app/)
+* [GreenShift Release 2](https://greeneryshift.netlify.app/)
+* [GreenShift Release 3](https://greenshift.netlify.app/)
+
+## Release Documentation
+
+### Overview
+
+Our app is a gamified platform designed to empower users to reduce their environmental impact by tracking and managing their CO2 footprint. The app combines data-driven insights, engaging tasks, and interactive features to motivate sustainable habits. With tools for tracking appliance usage, viewing CO2 data, and customizing a virtual garden that reflects environmental progress, the app provides a fun and actionable approach to sustainability.
+
+**Feature 1: Sign Up**
+* Users must be able to create an account to access the app.
+
+**Feature 2: Log In**
+* Users must be able to securely log in to their accounts.
+
+**Feature 3: Questionnaire**
+* Users are prompted with a questionnaire after creating an account to gather data or preferences.
+
+**Feature 4: Questionnaire Validation**
+* Users can skip questions or revise their answers and must select an answer to proceed.
+
+**Feature 5: Welcome Screen**
+* Users see a welcome screen after completing the questionnaire to transition to the main interface.
+
+**Feature 6: Navigation**
+* Users can freely navigate throughout the app, with clear indicators of their location.
+
+**Feature 7: Article Features**
+* Users can view articles in a gallery.
+* Read articles are marked and sorted separately.
+* Users can favorite articles and revisit them.
+
+**Feature 8: Daily Quote**
+* Users are prompted with daily quotes and images to inspire and engage them.
+
+**Feature 9: Shop Features**
+* Users can see animals and plants available for purchase.
+* Users can click items to view details, and point balances adjust after purchases.
+* The shop includes fun facts about items.
+
+**Feature 10: Calendar Integration**
+* Users see daily task completion, historical tasks, and goal progress in the calendar.
+
+**Feature 11: CO2 Tracking**
+* A graph compares the user’s CO2 footprint to the country average.
+* Historical CO2 footprint data is available by week, month, or year.
+* Users see total CO2 footprint and detailed breakdowns per appliance.
+* Feature 12: Appliance Management
+* Users can add, modify, and delete appliances from the CO2 page.
+
+**Feature 13: Task Management**
+* Users can start tasks from the home screen.
+* Tasks reward points and include clear descriptions and rewards.
+
+**Feature 14: Garden Features**
+* Users can customize their garden based on their CO2 footprint.
+* The garden dynamically updates based on user activity.
+
+**Feature 15: Personalization**
+* Users can change notification sounds, toggle preferences, and set content preferences.
+
+**Feature 16: Settings Enhancements**
+* Users can manage personal information, reset passwords, and log out.
+* The settings page includes navigation aids and links to Terms of Ser
+
+
