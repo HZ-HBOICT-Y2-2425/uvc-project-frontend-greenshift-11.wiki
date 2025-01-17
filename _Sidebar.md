@@ -11,5 +11,5 @@
 - [Branching Model](Branching-Model)
 - [Backlog documentation](Backlog-documentation)
 
-### New Developer
+### Developer Section
 - [Hotfix Documentation](Hotfix-Documentationn)
